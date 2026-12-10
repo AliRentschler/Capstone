@@ -1,10 +1,10 @@
-# [Project name]
+# Ali's Capstone
 
-[One sentence: what this tool does, and who it is for.]
+If you are planning your future career, this tool will help you count your prospective jobs by role level and industry and also to see which of your job applications need a follow-up today without reading each one.
 
 ## The problem
 
-[One or two sentences, in plain words: the problem this tool solves. Someone who has never met you should understand it.]
+This tool makes it easier to track and manage prospective jobs. 
 
 ## How to run it
 
