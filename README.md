@@ -16,10 +16,32 @@ You need nothing installed.
 Or click "Code", then "Download ZIP", unzip the folder, and open `index.html` in your browser.
 
 ## What it looks like when it works
+The report has 4 sections:
+application status summary
+role counts by job level
+applications to follow up on
+add a new application
 
-```
-[Copy the first few lines of what your page shows, from a run that followed the steps above.]
-```
+see example report below:
+Monday report
+
+29 active applications: 23 applied, 6 interviewed,
+ 
+Role Counts:
+Director count: 4
+Manager count: 13
+Senior count 11
+Other count: 1
+
+30 days: Harbor Light Insurance, Senior Web Developer (applied)
+30 days: Pinecrest Senior Living, Senior Web Developer (interview)
+30 days: Clearwater Labs, Office Systems Assistant Manager (applied)
+30 days: Northfield Library, Customer Success Manager (applied)
+
+Add a job application
+Company  
+Role  
+Add
 
 ## How I built it
 
