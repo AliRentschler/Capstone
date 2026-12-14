@@ -77,27 +77,66 @@ function drawReport() {
   const active = applications.filter(isActive);
   active.sort((first, second) => second.daysAgo - first.daysAgo);
   const interviews = active.filter((application) => application.status === "interview").length;
+ 
+  
+    let directorCount = 0;
+    let managerCount = 0;
+    let seniorCount = 0;
+    let otherCount = 0;
+
 //2- it then empties the list and adds one item per job application
   //createElement makes the item
   //textContent gives it to the LINE
   //append adds the item to the end of the list
   report.textContent = "";
   for (const application of active) {
+    let roleCategory;
     const item = document.createElement("li");
     item.textContent = toLine(application);
     report.append(item);
-  }
-//this line writes the count into the summary paragraph
-  summary.textContent = `${active.length} active applications: ${active.length - interviews} applied, ${interviews} interview`;
+  
+//Role count here:
+//console.log(role);
+//console.log(typeof role);
+
+   
+      
+if (application.role.includes("Director") || application.role.includes("director")) {
+roleCategory = "Director";
+ directorCount = directorCount + 1;
+} else if (application.role.includes("Manager") || application.role.includes("manager")) {
+  roleCategory = "Manager";
+  managerCount = managerCount + 1;
+}  else if (application.role.includes("Senior") || application.role.includes("senior")) {
+  roleCategory = "Senior";
+  seniorCount = seniorCount + 1;
+} else {
+ roleCategory = "Other";
+ otherCount = otherCount + 1; 
 }
+console.log(roleCategory);  
+}
+//industry count here: CAPSTONE Stretch goal* (if time allows)
+
+//this line writes the count into the summary paragraph
+  summary.textContent = `${active.length} active applications: ${active.length - interviews} applied, ${interviews} interviewed,
+  
+Role Counts:
+Director count: ${directorCount}
+Manager count: ${managerCount}
+Senior count ${seniorCount}
+Other count: ${otherCount}`;
+}
+
 //this draws the reportin the preview page
 drawReport();
 
-//these 3 quesry selectors find the form and its two boxes
+//these 3 query selectors find the form and its two boxes
 const addForm = document.querySelector("#add-form");
 const companyInput = document.querySelector("#company");
 const roleInput = document.querySelector("#role");
 //preventDefault comes first so the page does not reload and wipe your new line. trim removes spaces on both ends, and an empty company stops the function b/c RETURN, otherwise PUSH adds a new record to the array, draw draws the updated report and reset empties the boxes. (change the data, then redraw the page from the updated data)
+
 addForm.addEventListener("submit", function (event) {
   event.preventDefault();
   const company = companyInput.value.trim();
@@ -110,11 +149,3 @@ addForm.addEventListener("submit", function (event) {
 });
 
 
-///*
-//This is the hardest stretch of the course. Getting stuck partway is normal, and it is not a sign you cannot do this.
-
-//Start with your data: write the array of objects and print one record. Then make one line of your pseudocode work at a time in your pen. When the output is right, copy the changed panel into its file on GitHub and commit it, so when something breaks you know which change broke it.
-
-//When something breaks, use your debugging checklist before you ask anyone: read, reproduce, isolate, change one thing, re-run and compare.
-
-//Using My Code Coach to build the capstone is allowed and expected, under the rules below. It is a tutor here, not a ghostwriter, because in the code review session you explain this code on your own
