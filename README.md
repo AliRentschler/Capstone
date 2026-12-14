@@ -47,13 +47,13 @@ Add
 ## How I built it
 
 - Written in JavaScript, HTML and CSS, first as a pen on CodePen, then kept here and published with GitHub Pages.
-- The data is invented. [Or: the data is my own applications, company and role only.]
-- [One decision you made, and why you made it.]
-- AI use: [what My Code Coach helped with, what you kept, changed or rejected, and why. Copy the short version of your AI-use note.]
+- The data is invented. 
+- I added a roleCategory count to give insights into the level of each job. 
+- AI use: My Code Coach helped with me to strategize different ways to create actual code from the psuedocode, exploring javascript methods, and gaining awareness of how the HTML and CSS code can affect the output of the javascript code. Formatting goals had to be temporarily rejected if they were too complex to complete within time constraints.
 
 ## What I would change next
 
-- [One or two things you would add or fix with more time.]
+I would add an industry counter, and I would expand the statuses to include "dream jobs" and upskilling coursework required - and include a coursework and networking/events tracker a well.
 
 ## Files
 
