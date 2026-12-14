@@ -59,4 +59,4 @@ Add
 - `index.html`: the page, which loads `style.css` and `script.js`
 - `style.css`: [what it styles]
 - `script.js`: [what it holds and does]
-- `plan.md`: my capstone plan from the course<img width="1850" height="862" alt="image" src="https://github.com/user-attachments/assets/c15989b8-803b-472a-af0a-9844d2f5ad5e" />
+- `plan.md`: my capstone plan from the course</>
