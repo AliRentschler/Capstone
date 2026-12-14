@@ -17,10 +17,10 @@ Or click "Code", then "Download ZIP", unzip the folder, and open `index.html` in
 
 ## What it looks like when it works
 The report has 4 sections:
-application status summary
-role counts by job level
-applications to follow up on
-add a new application
+1. application status summary
+2. role counts by job level
+3. applications to follow up on
+4. add a new job application
 
 see example report below:
 Monday report
