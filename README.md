@@ -23,6 +23,7 @@ The report has 4 sections:
 4. add a new job application
 
 see example report below:
+
 Monday report
 
 29 active applications: 23 applied, 6 interviewed,
