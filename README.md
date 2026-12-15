@@ -10,7 +10,7 @@ This tool makes it easier to track and manage prospective jobs.
 
 You need nothing installed.
 
-1. Open the [live page]([your live address, which you add after turning on GitHub Pages]).
+1. Open the [live page](https://alirentschler.github.io/Capstone/)
 2. [What the visitor sees, or what to type or click, and what happens.]
 
 Or click "Code", then "Download ZIP", unzip the folder, and open `index.html` in your browser.
