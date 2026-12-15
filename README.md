@@ -60,4 +60,4 @@ I would add an industry counter, and I would expand the statuses to include "dre
 - `index.html`: the page, which loads `style.css` and `script.js`
 - `style.css`: styles the MONDAY REPORT
 - `script.js`: this holds the sample data and it counts your prospective jobs by role level and industry and allows you to see which of your job applications need a follow-up today without reading each one.
-- `plan.md`: my capstone plan from the course <https://docs.google.com/document/d/11l7E_bkgjV7cpZEkkfpNOT1XPjVvZX-zepG3KyzVKRE/edit?tab=t.0/>
+- `plan.md`: my capstone plan from the course [live page](<https://docs.google.com/document/d/11l7E_bkgjV7cpZEkkfpNOT1XPjVvZX-zepG3KyzVKRE/edit?tab=t.0/>)
