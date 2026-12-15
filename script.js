@@ -4,12 +4,12 @@
 
 const applications = [
 
-  { company: "Lakeshore Logistics", role: "Office Systems Manager", daysAgo: 18, level: "assistant", industry: "logistics", status: "rejected", replied: true },
-  { company: "Ridgeview Health", role: "Operations Senior Analyst", daysAgo: 1, level: "junior", industry: "healthcare", status: "interview", replied: true },
-  { company: "Maple Street Credit Union", role: "Senior Data Analyst", daysAgo: 9, level: "junior", industry: "banking", status: "applied", replied: false },
-  { company: "Northcoast Analytics", role: "Senior Web Developer", daysAgo: 21, level: "junior", industry: "analytics", status: "applied", replied: false },
-  { company: "Brightwater Utilities", role: "Director of Technical Support Specialist", daysAgo: 15, level: "other", industry: "utilities", status: "applied", replied: false },
-  { company: "Harbor Light Insurance", role: "Senior Web Developer", daysAgo: 30, level: "junior", industry: "insurance", status: "applied", replied: false },
+  { company: "Lakeshore Logistics", role: "Office Systems Manager", daysAgo: 18, status: "rejected", replied: true },
+  { company: "Ridgeview Health", role: "Operations Senior Analyst", daysAgo: 1, status: "interview", replied: true },
+  { company: "Maple Street Credit Union", role: "Senior Data Analyst", daysAgo: 9, status: "applied", replied: false },
+  { company: "Northcoast Analytics", role: "Senior Web Developer", daysAgo: 21, status: "applied", replied: false },
+  { company: "Brightwater Utilities", role: "Director of Technical Support Specialist", daysAgo: 15, status: "applied", replied: false },
+  { company: "Harbor Light Insurance", role: "Senior Web Developer", daysAgo: 30, status: "applied", replied: false },
   { company: "Cuyahoga Data Co.", role: "Office Systems Director", daysAgo: 6, status: "rejected", replied: true },
   { company: "Ironbridge Manufacturing", role: "Customer Success Manager", daysAgo: 17, status: "rejected", replied: true },
   { company: "Summit Pediatric Group", role: "Senior Data Analyst", daysAgo: 18, status: "rejected", replied: true },
